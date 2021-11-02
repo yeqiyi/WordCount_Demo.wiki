@@ -11,3 +11,9 @@
 ```go run Contractor.go```
 
 结果将保存在 ```result.txt```
+
+
+## 11.2更新
+
+增加容错机制，现在运行期间关闭任何Woker并至少保留一个Worker仍然能正常工作并输出正确结果。
+现在启动顺序发生了一些变化，需要先启动Contractor。
